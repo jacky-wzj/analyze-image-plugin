@@ -1,0 +1,25 @@
+{
+  "name": "analyze-image-plugin",
+  "version": "1.0.0",
+  "description": "Claude Code plugin: analyze images and PDFs using Gemini vision model",
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "skills",
+    "gemini",
+    "vision",
+    "image-analysis",
+    "pdf"
+  ],
+  "author": "xmly",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jacky-wzj/analyze-image-plugin"
+  },
+  "homepage": "https://github.com/jacky-wzj/analyze-image-plugin",
+  "files": [
+    ".claude-plugin/",
+    "skills/"
+  ]
+}

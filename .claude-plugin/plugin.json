@@ -1,0 +1,24 @@
+{
+  "name": "analyze-image",
+  "version": "1.0.0",
+  "description": "Analyze images and PDFs using Gemini vision model via a configurable API gateway",
+  "author": {
+    "name": "xmly"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/xmly/analyze-image-plugin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xmly/analyze-image-plugin.git"
+  },
+  "keywords": [
+    "claude-code",
+    "skills",
+    "gemini",
+    "vision",
+    "image-analysis",
+    "pdf",
+    "ocr"
+  ],
+  "skills": ["./skills/"]
+}
